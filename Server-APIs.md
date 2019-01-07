@@ -5,7 +5,7 @@ This APIs start with `/api/v1/your`.
 
 1. **Save** link with tags   
    ```
-   POST /api/v1/your/link
+   POST /api/v1/your/link/save
    {
       "url" : "https://github.com/bring-back/your-link",
       "tags" : [ "git", "bring-back", "your-link" ],
@@ -19,7 +19,7 @@ This APIs start with `/api/v1/your`.
 2. **Update** link   
    2.1. update tags    
       ```
-      PUT /api/v1/your/link/tags
+      PUT /api/v1/your/link/tags/update
       {
          "url" : "https://github.com/bring-back/your-link",
          "tags" : [ "bring-back", "your-link" ]
@@ -27,7 +27,7 @@ This APIs start with `/api/v1/your`.
       ```   
    2.2. change status of read
       ```
-      PUT /api/v1/your/link/read
+      PUT /api/v1/your/link/read/update
       {
          "url" : "https://github.com/bring-back/your-link",
          "read" : true
@@ -39,7 +39,7 @@ This APIs start with `/api/v1/your`.
 
 3. **Delete** link   
    ```
-   POST /api/v1/your/link
+   POST /api/v1/your/link/delete
    {
       "url" : "https://github.com/bring-back/your-link"
    }
