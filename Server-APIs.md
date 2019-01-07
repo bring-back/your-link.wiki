@@ -39,7 +39,7 @@ This APIs start with `/api/v1/your`.
 
 3. **Delete** link   
    ```
-   DELETE /api/v1/your/link
+   POST /api/v1/your/link
    {
       "url" : "https://github.com/bring-back/your-link"
    }
