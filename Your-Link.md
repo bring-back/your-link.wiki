@@ -1,8 +1,9 @@
 ## YourLink
 Link that user saved.
 
-- URL (use as ID)
-- tags
+- URL (use as ID) : String
+- tags : List<String>
+- read : boolean
 
 ### Need to...
 - get YourLink list by tag
