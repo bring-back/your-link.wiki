@@ -14,4 +14,5 @@ This application will keep, manage and remind your links.
 #### In the future
 * We can recommend the links you needs - by AI
 * You can follow the tags and get good links
-* Communicate with other user with the link + can also like and unlike
+* Communicate with other user with the link + can also vote good or bad.
+* You can add Bookmark for links that you frequently access.
