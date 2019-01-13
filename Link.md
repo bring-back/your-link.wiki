@@ -1,4 +1,5 @@
-### Link Meta
+### Link
+Link meta data.
 
 - Link URL
 - Recommended tags
