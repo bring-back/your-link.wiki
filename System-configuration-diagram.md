@@ -1,1 +1,1 @@
-![your-link](https://bring-back.slack.com/files/U9F92MSHW/FFCC6PVNF/image.png)
+![your-link](https://user-images.githubusercontent.com/13805076/53296810-460bcf00-3857-11e9-80a5-759f73722110.png)
